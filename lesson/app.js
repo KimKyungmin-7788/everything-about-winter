@@ -111,7 +111,7 @@ function narrate(key, text, btn) {
 
 /* ---------- snow / rain canvas ---------- */
 const cv = $('#snow'), cx = cv.getContext('2d');
-let flakes = [], target = 60, mode = 'snow';
+let flakes = [], target = 0, mode = 'snow';
 function mk(top) { return { x: Math.random() * W, y: top ? -20 : Math.random() * H, r: 2 + Math.random() * 5, s: .6 + Math.random() * 1.4, w: Math.random() * 6.28, d: Math.random() * .02 + .005 }; }
 function setSnow(n, m = 'snow') { target = n; mode = m; }
 function burst(n) { for (let i = 0; i < n; i++) flakes.push(mk(true)); }
@@ -166,7 +166,7 @@ const S = [];
 function slide(def) { S.push(def); }
 
 /* S1 표지 */
-slide({ phase: 0, snow: 90,
+slide({ phase: 0,
   notes: { say: ['(표지를 보여 주며) 창밖을 보세요. 하늘에서 무엇이 내리고 있나요?', '오늘은 아기곰 포근이의 겨울 이야기를 함께 볼 거예요.', '"눌러서 시작해요" 버튼을 친구가 나와서 눌러 볼까요?'],
     expect: '눈, 하얀 거, 겨울', lv: { 가: '"눈이 와요"처럼 문장으로 말하기', 나: '"눈" 낱말로 말하기', 다: '화면 속 눈을 손가락으로 가리키기 / 시작 버튼 누르기' } },
   build(s) {
@@ -179,7 +179,7 @@ slide({ phase: 0, snow: 90,
 });
 
 /* S3 서리 닦기 */
-slide({ phase: 0, snow: 30,
+slide({ phase: 0,
   notes: { say: ['창문에 하얀 서리가 꼈어요. 서리는 추운 날 유리창에 생기는 얼음 알갱이예요.', '한 명씩 나와서 손으로 닦아 볼까요? 창밖은 어떤 계절일까요?', '(공개 후) 하얀 눈, 눈사람이 보여요. 지금은 어떤 계절일까요? — 겨울!', '오늘은 겨울이 어떤 계절인지, 겨울에는 어떻게 생활하는지 알아봐요.'],
     expect: '눈사람, 눈, 겨울', lv: { 가: '"눈사람이에요", "눈으로 만들어요" 말하기', 나: '닦으면서 "눈사람" 따라 말하기', 다: '교사와 손을 잡고 함께 문지르기' } },
   build(s, st) {
@@ -216,7 +216,7 @@ slide({ phase: 0, snow: 30,
 });
 
 /* S3 사계절과 겨울의 달 */
-slide({ phase: 1, snow: 20,
+slide({ phase: 1,
   notes: { say: ['1년에는 계절이 네 개 있어요. 봄, 여름, 가을, 겨울!', '계절 칸을 하나씩 눌러 볼까요? 계절마다 어떤 달이 있나요?', '겨울은 몇 월일까요? — 12월, 1월, 2월이에요.', '지금은 12월! 겨울이 시작되었어요. 겨울은 1년 중 가장 추운 계절이에요.'],
     expect: '봄-꽃, 여름-더워요, 가을-낙엽, 겨울-눈 / 12월·1월·2월', lv: { 가: '"겨울은 12월, 1월, 2월이에요" 말하기', 나: '겨울 칸을 찾아 누르고 달 이름 따라 읽기', 다: '눈송이 그림(겨울)을 찾아 누르기' } },
   build(s) {
@@ -256,7 +256,7 @@ slide({ phase: 1, snow: 20,
 });
 
 /* S4 겨울은 왜 추울까? */
-slide({ phase: 1, snow: 0,
+slide({ phase: 1,
   notes: { say: ['여름과 겨울, 해가 어떻게 다를까요? [여름] [겨울] 버튼을 번갈아 눌러 보세요.', '여름에는 해가 하늘 높이 떠요. 겨울에는 해가 낮게 떠요.', '해가 낮으면 햇빛이 비스듬히 비춰서 땅이 덜 따뜻해져요.', '겨울에는 낮이 짧고 밤이 길어요. 그래서 겨울은 추워요.', '(덧붙여) 12월 22일쯤은 동지 — 1년 중 밤이 가장 긴 날이에요.'],
     expect: '겨울 해가 낮아요, 낮이 짧아요', lv: { 가: '"겨울에는 해가 낮게 떠서 추워요" 말하기', 나: '해가 높다/낮다 손으로 표현하기', 다: '여름·겨울 버튼 누르고 해 움직임 보기' } },
   build(s) {
@@ -310,7 +310,7 @@ slide({ phase: 1, snow: 0,
   }
 });
 /* S2 겨울 날씨는 어때요? (날씨 특징) */
-slide({ phase: 1, snow: 0,
+slide({ phase: 1,
   notes: { say: ['겨울 날씨는 어떨까요? 더울까요, 추울까요?', '(추워요를 고른 뒤) 맞아요! 겨울은 추워요. 추우면 어떤 일이 생길까요? 카드를 하나씩 눌러 봐요.', '눈이 와요 / 물이 꽁꽁 얼어요 / 바람이 차가워요 / 입김이 나와요', '(덧붙여) 오늘 우리 동네 날씨는 어때요? 창밖을 볼까요? 눈이 안 와도 겨울은 추워요.'],
     expect: '추워요, 눈이 와요, 얼음, 바람', lv: { 가: '"겨울은 추워요", "눈이 와요" 문장으로 말하기', 나: '카드를 누르고 낱말(눈·얼음·바람·입김) 따라 말하기', 다: '더워요/추워요 중 하나 누르기, 몸을 떠는 동작 따라 하기' } },
   build(s) {
@@ -364,7 +364,7 @@ slide({ phase: 1, snow: 0,
 });
 
 /* S6 온도를 내려 보세요 (0℃와 얼음·눈) */
-slide({ phase: 1, snow: 0,
+slide({ phase: 1,
   notes: { say: ['온도계를 아래로 내려 볼까요? 손가락으로 끌거나 ▼ 버튼을 눌러요.', '온도가 내려가면 연못과 하늘이 어떻게 변하나요?', '0℃가 되면 물이 꽁꽁 얼어 얼음이 돼요. 비 대신 눈이 내려요.', '0℃보다 낮은 온도를 "영하"라고 해요. 겨울에는 영하인 날이 많아요.'],
     expect: '얼음이 돼요, 눈이 와요', lv: { 가: '"0℃보다 낮으면 물이 얼어요" 말하기, 영하 읽기', 나: '▼ 버튼을 눌러 0℃까지 내리고 "얼음" 말하기', 다: '교사와 함께 온도계를 끌어내리기' } },
   build(s) {
@@ -453,7 +453,7 @@ function storyNotes(i) { const d = STORY[i]; return { say: ['🔊 나레이션: 
 function hint(s, t, x, y) { const h = el('div', 'hint', '👆 ' + t); h.style.left = x + 'px'; h.style.top = y + 'px'; s.append(h); return h; }
 
 /* S4 창가 */
-slide({ phase: 2, snow: 40, notes: storyNotes(0),
+slide({ phase: 2, notes: storyNotes(0),
   build(s) {
     storyBase(s, 0);
     const h = hint(s, '창문을 눌러 보세요', 1250, 160);
@@ -463,7 +463,7 @@ slide({ phase: 2, snow: 40, notes: storyNotes(0),
   }
 });
 /* S5 추워요 */
-slide({ phase: 2, snow: 70, notes: storyNotes(1),
+slide({ phase: 2, notes: storyNotes(1),
   build(s) {
     storyBase(s, 1);
     const bear = pic('C02', 660, 230, 600, 600, 'tap'); s.append(bear);
@@ -472,7 +472,7 @@ slide({ phase: 2, snow: 70, notes: storyNotes(1),
   }
 });
 /* S6 송이와 바구니 */
-slide({ phase: 2, snow: 50, notes: storyNotes(2),
+slide({ phase: 2, notes: storyNotes(2),
   build(s) {
     storyBase(s, 2);
     s.append(pic('C02', 220, 250, 560, 560));
@@ -492,7 +492,7 @@ slide({ phase: 2, snow: 50, notes: storyNotes(2),
   }
 });
 /* S7 눈 굴리기 */
-slide({ phase: 2, snow: 50, notes: storyNotes(3),
+slide({ phase: 2, notes: storyNotes(3),
   build(s) {
     storyBase(s, 3);
     s.append(pic('C03', 130, 230, 540, 560));
@@ -509,7 +509,7 @@ slide({ phase: 2, snow: 50, notes: storyNotes(3),
   }
 });
 /* S8 코코아 */
-slide({ phase: 2, snow: 0, notes: storyNotes(4),
+slide({ phase: 2, notes: storyNotes(4),
   build(s) {
     storyBase(s, 4);
     s.append(pic('C03', 300, 200, 560, 600));
@@ -522,7 +522,7 @@ slide({ phase: 2, snow: 0, notes: storyNotes(4),
 });
 
 /* S9 포근이 옷 입혀주기 */
-slide({ phase: 3, snow: 60,
+slide({ phase: 3,
   notes: { say: ['포근이가 다시 놀러 나가려고 해요. 그런데 아직 반팔이네요!', '겨울옷을 골라서 포근이에게 끌어다 주세요. 눌러도 돼요.', '(여름 옷을 고르면) 이건 여름에 입는 옷이에요. 겨울에는 따뜻한 옷!', '온도계를 보세요. 옷을 입을수록 따뜻해져요.'],
     expect: '장갑, 목도리, 털모자, 패딩, 부츠 고르기', lv: { 가: '옷 이름과 입는 곳을 말하며 끌어 놓기', 나: '교사가 "장갑 주세요" 하면 찾아서 끌어 놓기', 다: '옷을 누르기만 해도 포근이에게 날아감 (끌기 어려우면 누르기)' } },
   build(s) {
@@ -586,7 +586,7 @@ slide({ phase: 3, snow: 60,
 });
 
 /* S13 겨울에 먹는 음식 */
-slide({ phase: 3, snow: 20,
+slide({ phase: 3,
   notes: { say: ['겨울에는 어떤 음식을 먹을까요? 카드를 눌러 뒤집어 봐요.', '귤은 겨울에 나는 과일이에요. 비타민 C가 많아서 감기를 막아 줘요.', '팥죽은 동지에 먹는 음식이에요. 김장은 겨울 동안 먹을 김치를 한꺼번에 담그는 일이에요.', '여러분은 어떤 겨울 음식을 먹어 봤어요?'],
     expect: '붕어빵, 군고구마, 귤, 호빵', lv: { 가: '음식 이름과 설명 한 가지 말하기', 나: '카드를 뒤집고 음식 이름 따라 읽기', 다: '먹어 본 음식 카드 가리키기' } },
   build(s) {
@@ -607,7 +607,7 @@ slide({ phase: 3, snow: 20,
   }
 });
 /* S10 겨울일까? 여름일까? */
-slide({ phase: 3, snow: 30,
+slide({ phase: 3,
   notes: { say: ['이 그림은 겨울에 볼 수 있을까요, 여름에 볼 수 있을까요?', '겨울이면 눈 바구니, 여름이면 해 바구니를 눌러 주세요. 그림을 끌어다 넣어도 돼요.', '시간이 부족하면 아래 "4장" 버튼으로 줄이세요.'],
     expect: '붕어빵·군고구마·썰매·코코아 = 겨울 / 수박·부채·샌들·밀짚모자 = 여름', lv: { 가: '"붕어빵은 겨울에 먹어요" 이유와 함께 말하기', 나: '바구니를 고르고 "겨울!" 말하기', 다: '교사가 바구니 두 개를 가리키면 하나 누르기' } },
   build(s) {
@@ -659,7 +659,7 @@ slide({ phase: 3, snow: 30,
 });
 
 /* S15 겨울 행사 달력 */
-slide({ phase: 3, snow: 40,
+slide({ phase: 3,
   notes: { say: ['12월 달력을 보세요. 반짝이는 날이 세 개 있어요. 눌러 볼까요?', '22일은 동지예요. 1년 중 밤이 가장 긴 날, 팥죽을 먹어요.', '25일은 크리스마스예요. 무슨 요일일까요? — 금요일!', '31일은 한 해의 마지막 날, 다음 날 1월 1일은 새해예요.'],
     expect: '크리스마스, 25일, 금요일', lv: { 가: '날짜와 요일 읽기 ("12월 25일 금요일")', 나: '반짝이는 날짜 누르고 행사 이름 따라 말하기', 다: '트리 그림이 있는 날 누르기' } },
   build(s) {
@@ -689,7 +689,7 @@ slide({ phase: 3, snow: 40,
 });
 
 /* S16 겨울 안전 O/X */
-slide({ phase: 3, snow: 40,
+slide({ phase: 3,
   notes: { say: ['겨울에 건강하고 안전하게 지내는 방법을 알아봐요. 맞으면 O, 틀리면 X!', '빙판길은 미끄러워요. 주머니에서 손을 빼고 천천히 걸어요.', '장갑·목도리로 동상을 막고, 손을 씻어 감기를 예방해요.'],
     expect: 'X, O, O, X', lv: { 가: '왜 그런지 이유 말하기', 나: 'O/X 고르고 따라 말하기', 다: 'O, X 중 하나 누르기 (팔로 O/X 동작도 가능)' } },
   build(s) {
@@ -721,7 +721,7 @@ slide({ phase: 3, snow: 40,
   }
 });
 /* S12 낱말 카드 */
-slide({ phase: 4, snow: 30,
+slide({ phase: 4,
   notes: { say: ['오늘 배운 겨울 낱말을 다시 볼까요?', '카드를 누르면 뒤집혀요. 다 같이 읽어요!', '"다 같이 읽기"를 누르면 하나씩 뒤집으며 읽어 줘요.', '(2차시 시작할 때 이 화면으로 복습하세요)'],
     expect: '눈, 얼음, 장갑, 목도리, 패딩, 붕어빵, 귤, 크리스마스', lv: { 가: '카드를 뒤집기 전에 이름 먼저 말하기', 나: '뒤집은 뒤 따라 읽기', 다: '교사가 말하는 낱말의 카드 누르기 / 소리 듣기' } },
   build(s) {
@@ -759,7 +759,7 @@ slide({ phase: 4, snow: 30,
 });
 
 /* S18 겨울 정리 마인드맵 */
-slide({ phase: 4, snow: 30,
+slide({ phase: 4,
   notes: { say: ['오늘 배운 겨울을 정리해 볼까요? 가지를 하나씩 눌러요.', '겨울 날씨는? 겨울 옷은? 겨울 음식은? 겨울 행사는?', '(학생이 먼저 말해 보게 한 뒤 누르세요)'],
     expect: '날씨-춥다·눈·얼음 / 옷-패딩·장갑 / 음식-붕어빵·귤 / 행사-크리스마스·동지', lv: { 가: '가지를 누르기 전에 먼저 두 가지 이상 말하기', 나: '가지를 누르고 낱말 따라 읽기', 다: '교사가 말하는 가지 누르기' } },
   build(s) {
@@ -789,7 +789,7 @@ slide({ phase: 4, snow: 30,
 });
 
 /* S19 별 모으기 + 인사 */
-slide({ phase: 4, snow: 80,
+slide({ phase: 4,
   notes: { say: ['오늘 모은 별을 세어 볼까요? 하나, 둘, 셋…', '다음 시간에는 활동지로 오늘 배운 겨울을 다시 정리해요.', '포근이에게 손을 흔들어 인사해요. 겨울에는 따뜻하게 입고 다녀요!'],
     expect: '별 개수 세기, 안녕!', lv: { 가: '별 개수를 세어 말하고 오늘 배운 것 한 가지 말하기', 나: '교사와 함께 별 세기', 다: '손 흔들어 인사하기' } },
   build(s) {
@@ -823,7 +823,7 @@ function go(i) {
   const s = el('section', 'slide'); slidesEl.append(s); curEl = s;
   S[i].build(s);
   requestAnimationFrame(() => requestAnimationFrame(() => s.classList.add('on')));
-  setSnow(S[i].snow ?? 40, 'snow');
+  flakes.length = 0; setSnow(0, 'snow'); // 배경 눈 효과 없음 — 상호작용 때만 잠깐 내림
   if (i > 0) sfx.page();
   if (S[i].phase !== curPhase) { if (curPhase >= 0 && phaseStart) phaseT[curPhase] += Date.now() - phaseStart; curPhase = S[i].phase; phaseStart = Date.now(); }
   $('#pageno').textContent = `${i + 1} / ${S.length}`;

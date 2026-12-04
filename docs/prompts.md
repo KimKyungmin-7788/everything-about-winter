@@ -17,9 +17,9 @@
 
 1. **첫 검토 묶음:** C01 → B03 → I01 (세 계열의 톤 확정, 선생님 승인)
 2. 캐릭터: C02 · C05 · C06 · C07 → (I01~I05 승인 후) C04 · C03
-3. 물건: I02 ~ I22
+3. 물건: I02 ~ I26
 4. 배경: B04 · B02 → (캐릭터 승인 후) B01
-5. 활동지: A01 ~ A03 · L01
+5. 장면: A01 ~ A05 · L01
 
 ---
 
@@ -407,9 +407,9 @@ Use attached image 1 only as the style reference for object illustrations (same 
 Use attached image 1 only as the style reference for object illustrations (same line, coloring, texture and level of detail); do not redraw that object. Illustrate a single object: two round white steamed buns (Korean hoppang), soft and puffy, one torn open showing sweet red bean filling, no plate, no text. Simple, clear silhouette that is easy to recognize at small size, centered. Single isolated subject, entire subject fully visible with generous empty margin on all sides, transparent background with a real alpha channel, no ground, no cast shadow, no background scenery, no frame or border. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
 ```
 
-## I22 — 선물 상자 스티커
+## I22 — 선물 상자
 
-- **사용 화면:** 활동지 1쪽 (다용)
+- **사용 화면:** S15, 활동지 3쪽 (다용 스티커)
 - **규격:** 1024x1024, 투명 배경
 - **첨부 순서:** 이미지 1 = I01 (승인본) — 물건 스타일 기준
 - **저장 이름:** `assets/img/I22.png`
@@ -419,40 +419,112 @@ Use attached image 1 only as the style reference for object illustrations (same 
 Use attached image 1 only as the style reference for object illustrations (same line, coloring, texture and level of detail); do not redraw that object. Illustrate a single object: a small square present box wrapped in muted brick-red paper with a cream ribbon and bow. Simple, clear silhouette that is easy to recognize at small size, centered. Single isolated subject, entire subject fully visible with generous empty margin on all sides, transparent background with a real alpha channel, no ground, no cast shadow, no background scenery, no frame or border. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
 ```
 
+## I23 — 귤
+
+- **사용 화면:** S13 겨울 음식, S17 낱말
+- **규격:** 1024x1024, 투명 배경
+- **첨부 순서:** 이미지 1 = I01 (승인본) — 물건 스타일 기준
+- **저장 이름:** `assets/img/I23.png`
+- **통과 기준:** 물건 하나만 / 작게 줄여도 무엇인지 알아봄 / 투명 배경 / 글자 없음
+
+```
+Use attached image 1 only as the style reference for object illustrations (same line, coloring, texture and level of detail); do not redraw that object. Illustrate a single object: three Korean mandarin oranges (gyul), bright soft orange with small green leaves, one partly peeled showing segments. Simple, clear silhouette that is easy to recognize at small size, centered. Single isolated subject, entire subject fully visible with generous empty margin on all sides, transparent background with a real alpha channel, no ground, no cast shadow, no background scenery, no frame or border. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+```
+
+## I24 — 팥죽
+
+- **사용 화면:** S13 겨울 음식, S15 동지
+- **규격:** 1024x1024, 투명 배경
+- **첨부 순서:** 이미지 1 = I01 (승인본) — 물건 스타일 기준
+- **저장 이름:** `assets/img/I24.png`
+- **통과 기준:** 물건 하나만 / 작게 줄여도 무엇인지 알아봄 / 투명 배경 / 글자 없음
+
+```
+Use attached image 1 only as the style reference for object illustrations (same line, coloring, texture and level of detail); do not redraw that object. Illustrate a single object: a cream ceramic bowl of Korean red bean porridge (patjuk), deep reddish-brown porridge with a few small round white rice-cake balls on top, wooden spoon beside, no steam. Simple, clear silhouette that is easy to recognize at small size, centered. Single isolated subject, entire subject fully visible with generous empty margin on all sides, transparent background with a real alpha channel, no ground, no cast shadow, no background scenery, no frame or border. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+```
+
+## I25 — 김장 김치
+
+- **사용 화면:** S13 겨울 음식
+- **규격:** 1024x1024, 투명 배경
+- **첨부 순서:** 이미지 1 = I01 (승인본) — 물건 스타일 기준
+- **저장 이름:** `assets/img/I25.png`
+- **통과 기준:** 물건 하나만 / 작게 줄여도 무엇인지 알아봄 / 투명 배경 / 글자 없음
+
+```
+Use attached image 1 only as the style reference for object illustrations (same line, coloring, texture and level of detail); do not redraw that object. Illustrate a single object: a large shallow ceramic bowl of freshly made Korean napa cabbage kimchi, red pepper seasoning, whole folded cabbage leaves, appetizing and simple. Simple, clear silhouette that is easy to recognize at small size, centered. Single isolated subject, entire subject fully visible with generous empty margin on all sides, transparent background with a real alpha channel, no ground, no cast shadow, no background scenery, no frame or border. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+```
+
+## I26 — 크리스마스 트리
+
+- **사용 화면:** S15 크리스마스, S17·S18
+- **규격:** 1024x1024, 투명 배경
+- **첨부 순서:** 이미지 1 = I01 (승인본) — 물건 스타일 기준
+- **저장 이름:** `assets/img/I26.png`
+- **통과 기준:** 물건 하나만 / 작게 줄여도 무엇인지 알아봄 / 투명 배경 / 글자 없음
+
+```
+Use attached image 1 only as the style reference for object illustrations (same line, coloring, texture and level of detail); do not redraw that object. Illustrate a single object: a small decorated Christmas pine tree with a gold star on top, muted red and cream ornaments, soft string lights, a wooden pot base, no gifts. Simple, clear silhouette that is easy to recognize at small size, centered. Single isolated subject, entire subject fully visible with generous empty margin on all sides, transparent background with a real alpha channel, no ground, no cast shadow, no background scenery, no frame or border. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+```
+
 ## A01 — 눈사람 만들기
 
-- **사용 화면:** 활동지 문항 7 카드
+- **사용 화면:** 활동지 문항 8 카드
 - **규격:** 1536x1024 → 16:9
 - **첨부 순서:** 이미지 1 = C03 / 이미지 2 = C05 (승인본)
 - **저장 이름:** `assets/img/A01.png`
 - **통과 기준:** 캐릭터가 승인본과 같음 / 활동이 한눈에 보임 / 흑백 인쇄해도 구분됨
 
 ```
-A small picture-book vignette scene: the bear rolling and stacking snowballs to build a snowman together with the girl. The bear is exactly the bear from image 1 in his winter clothes, the girl is exactly the girl from image 2 — keep their faces, colors and outfits the same. Simple soft snowy background with a pale cream-white sky and a few pine trees, low detail so it reads clearly when printed small. Characters centered with space above their heads. Wide landscape composition for a 16:9 slide: keep the top 8% and bottom 8% free of important content because the image will be cropped from 3:2 to 16:9. Full-bleed illustration, no frame, no border, no white margin. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+A small picture-book vignette scene: the bear rolling and stacking snowballs to build a snowman together with the girl. The bear is exactly the bear from image 1 in his winter clothes, the girl is exactly the girl from image 2 — keep faces, colors and outfits the same. Simple soft snowy background with a pale cream-white sky and a few pine trees, low detail so it reads clearly when printed small. Characters centered with space above their heads. Wide landscape composition for a 16:9 slide: keep the top 8% and bottom 8% free of important content because the image will be cropped from 3:2 to 16:9. Full-bleed illustration, no frame, no border, no white margin. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
 ```
 
 ## A02 — 썰매 타기
 
-- **사용 화면:** 활동지 문항 7 카드
+- **사용 화면:** 활동지 문항 8 카드
 - **규격:** 1536x1024 → 16:9
 - **첨부 순서:** 이미지 1 = C03 / 이미지 2 = C05 (승인본)
 - **저장 이름:** `assets/img/A02.png`
 - **통과 기준:** 캐릭터가 승인본과 같음 / 활동이 한눈에 보임 / 흑백 인쇄해도 구분됨
 
 ```
-A small picture-book vignette scene: the bear and the girl riding a small wooden sled down a gentle snowy slope, happy. The bear is exactly the bear from image 1 in his winter clothes, the girl is exactly the girl from image 2 — keep their faces, colors and outfits the same. Simple soft snowy background with a pale cream-white sky and a few pine trees, low detail so it reads clearly when printed small. Characters centered with space above their heads. Wide landscape composition for a 16:9 slide: keep the top 8% and bottom 8% free of important content because the image will be cropped from 3:2 to 16:9. Full-bleed illustration, no frame, no border, no white margin. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+A small picture-book vignette scene: the bear and the girl riding a small wooden sled down a gentle snowy slope, happy. The bear is exactly the bear from image 1 in his winter clothes, the girl is exactly the girl from image 2 — keep faces, colors and outfits the same. Simple soft snowy background with a pale cream-white sky and a few pine trees, low detail so it reads clearly when printed small. Characters centered with space above their heads. Wide landscape composition for a 16:9 slide: keep the top 8% and bottom 8% free of important content because the image will be cropped from 3:2 to 16:9. Full-bleed illustration, no frame, no border, no white margin. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
 ```
 
 ## A03 — 눈싸움
 
-- **사용 화면:** 활동지 문항 7 카드
+- **사용 화면:** 활동지 문항 8 카드
 - **규격:** 1536x1024 → 16:9
 - **첨부 순서:** 이미지 1 = C03 / 이미지 2 = C05 (승인본)
 - **저장 이름:** `assets/img/A03.png`
 - **통과 기준:** 캐릭터가 승인본과 같음 / 활동이 한눈에 보임 / 흑백 인쇄해도 구분됨
 
 ```
-A small picture-book vignette scene: the bear and the girl having a gentle playful snowball fight, laughing, soft snowballs in the air. The bear is exactly the bear from image 1 in his winter clothes, the girl is exactly the girl from image 2 — keep their faces, colors and outfits the same. Simple soft snowy background with a pale cream-white sky and a few pine trees, low detail so it reads clearly when printed small. Characters centered with space above their heads. Wide landscape composition for a 16:9 slide: keep the top 8% and bottom 8% free of important content because the image will be cropped from 3:2 to 16:9. Full-bleed illustration, no frame, no border, no white margin. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+A small picture-book vignette scene: the bear and the girl having a gentle playful snowball fight, laughing, soft snowballs in the air. The bear is exactly the bear from image 1 in his winter clothes, the girl is exactly the girl from image 2 — keep faces, colors and outfits the same. Simple soft snowy background with a pale cream-white sky and a few pine trees, low detail so it reads clearly when printed small. Characters centered with space above their heads. Wide landscape composition for a 16:9 slide: keep the top 8% and bottom 8% free of important content because the image will be cropped from 3:2 to 16:9. Full-bleed illustration, no frame, no border, no white margin. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+```
+
+## A04 — 빙판길 조심히 걷기
+
+- **사용 화면:** S16 안전 퀴즈
+- **규격:** 1536x1024 → 16:9
+- **첨부 순서:** 이미지 1 = C03 (승인본)
+- **저장 이름:** `assets/img/A04.png`
+- **통과 기준:** 캐릭터가 승인본과 같음 / 활동이 한눈에 보임 / 흑백 인쇄해도 구분됨
+
+```
+A small picture-book vignette scene: the bear in his winter clothes walking carefully with small steps on an icy sidewalk, arms out for balance, hands out of pockets, a few shiny ice patches on the path. The bear is exactly the bear from image 1 in his winter clothes — keep faces, colors and outfits the same. Simple soft snowy background with a pale cream-white sky and a few pine trees, low detail so it reads clearly when printed small. Characters centered with space above their heads. Wide landscape composition for a 16:9 slide: keep the top 8% and bottom 8% free of important content because the image will be cropped from 3:2 to 16:9. Full-bleed illustration, no frame, no border, no white margin. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
+```
+
+## A05 — 손 씻기
+
+- **사용 화면:** S16 안전 퀴즈
+- **규격:** 1536x1024 → 16:9
+- **첨부 순서:** 이미지 1 = C03 (승인본)
+- **저장 이름:** `assets/img/A05.png`
+- **통과 기준:** 캐릭터가 승인본과 같음 / 활동이 한눈에 보임 / 흑백 인쇄해도 구분됨
+
+```
+A small picture-book vignette scene: the bear in his winter clothes, mittens taken off and placed beside the sink, washing his paws with soap bubbles at a small bathroom sink, warm indoor light. The bear is exactly the bear from image 1 in his winter clothes — keep faces, colors and outfits the same. Simple warm indoor background, low detail so it reads clearly when printed small. Characters centered with space above their heads. Wide landscape composition for a 16:9 slide: keep the top 8% and bottom 8% free of important content because the image will be cropped from 3:2 to 16:9. Full-bleed illustration, no frame, no border, no white margin. Style: warm pastel children's picture-book illustration, soft colored-pencil and watercolor texture, gentle sketchy pencil outlines, cozy calm mood. Palette: creamy white snow, soft lavender-blue shadows, honey brown, strawberry-milk pink, muted brick-red accents, dusty navy-lavender sky. Low contrast, no neon colors, no 3D render, no photorealism, no harsh black outlines. Cute but not babyish, suitable for elementary and middle school students. Absolutely no text, letters, numbers, signature or watermark anywhere in the image.
 ```
 
 ## L01 — 스노우볼 색칠 도안

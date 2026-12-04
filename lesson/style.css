@@ -193,7 +193,7 @@ button{font-family:inherit;color:inherit;cursor:pointer;border:none;background:n
 #modal .x{position:absolute;right:30px;top:24px;font-size:40px}
 #modal .small{font-size:24px;color:#8A80B0;margin:8px 0}
 
-#toast{position:absolute;left:50%;top:110px;transform:translate(-50%,-30px);font-size:58px;background:#fff;color:var(--navy);padding:18px 50px;border-radius:50px;box-shadow:0 8px 0 #DCD5EF;opacity:0;transition:.4s;z-index:70;pointer-events:none;white-space:nowrap}
+#toast{position:absolute;left:50%;top:930px;transform:translate(-50%,-30px);font-size:58px;background:#fff;color:var(--navy);padding:18px 50px;border-radius:50px;box-shadow:0 8px 0 #DCD5EF;opacity:0;transition:.4s;z-index:70;pointer-events:none;white-space:nowrap}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 
 /* winter weather effects */
@@ -203,3 +203,95 @@ button{font-family:inherit;color:inherit;cursor:pointer;border:none;background:n
 @keyframes gust{to{transform:translateX(2700px)}}
 .puff{border-radius:50%;background:radial-gradient(#FFFFFFF0,#FFFFFF00 70%);animation:puff 2.6s ease-out both}
 @keyframes puff{from{opacity:0;transform:scale(.3)}30%{opacity:1}to{opacity:0;transform:translate(220px,-260px) scale(2.2)}}
+
+/* ---------- 겨울 알기 (이론) ---------- */
+.wheel{width:100%;height:100%;overflow:visible}
+.wheel .sec{cursor:pointer;transition:opacity .3s;transform-origin:360px 360px}
+.wheel .sec.dim{opacity:.45}
+.wheel .sec svg{width:120px;height:120px}
+.wheel .sn{font-family:Jua;font-size:46px;fill:#4B3F4E}
+.wheel .mn{font-family:Jua;font-size:30px;fill:#6A6290}
+.secpop{animation:secpop .5s}
+@keyframes secpop{50%{transform:scale(1.05)}}
+.infopanel{background:#FFFFFFE0;border-radius:44px;box-shadow:0 10px 0 #DCD5EF;padding:40px 48px;transition:background .5s}
+.infopanel .ih{font-size:64px;color:var(--navy);margin-bottom:24px}
+.infopanel p{font-size:44px;line-height:1.45;margin-top:16px}
+.infopanel .key{background:#fff;border-radius:24px;padding:14px 24px;font-size:40px}
+.months{display:flex;gap:22px}
+.months span{background:#fff;border-radius:28px;padding:18px 30px;font-size:62px;color:var(--navy);box-shadow:0 6px 0 #0001}
+.toggle{display:flex;gap:30px;justify-content:center}
+.toggle button{flex:1;font-size:50px;background:#fff;border-radius:50px;box-shadow:0 7px 0 #DCD5EF}
+.toggle button.sel{box-shadow:0 0 0 8px var(--gold),0 7px 0 #DCD5EF}
+.irow{display:flex;justify-content:space-between;align-items:center;font-size:44px;padding:18px 0;border-bottom:3px dashed #0001}
+.irow b{font-weight:400;color:#7A6F96}
+.daybar{position:relative;height:70px;border-radius:35px;background:#4A4F7A;overflow:hidden;margin:20px 0}
+.daybar i{position:absolute;left:0;top:0;bottom:0;background:#FFD36E;transition:width .8s}
+.daybar em{position:absolute;left:24px;top:14px;font-style:normal;font-size:32px;color:#6A4A00}
+.daybar em.n{left:auto;right:24px;color:#fff}
+.keyline{position:absolute;left:90px;right:90px;top:172px;text-align:center;font-size:44px;background:#FFF6DA;border-radius:30px;padding:14px 20px;z-index:20;box-shadow:0 6px 0 #EBD9A2}
+.keyline b{color:#C9574B;font-weight:400}
+.sunscene svg{width:100%;height:100%}
+
+.bigthermo{position:absolute;touch-action:none;cursor:ns-resize}
+.bigthermo .tube{position:absolute;left:70px;top:20px;width:70px;height:620px;border-radius:35px;background:#fff;box-shadow:inset 0 0 0 7px #E1DAF2;overflow:hidden}
+.bigthermo .merc{position:absolute;left:18px;right:18px;bottom:0;border-radius:20px;background:linear-gradient(#F29A7E,#8EB8E6)}
+.bigthermo .bulb{position:absolute;left:40px;top:600px;width:130px;height:130px;border-radius:50%;background:#8EB8E6;box-shadow:0 0 0 7px #E1DAF2}
+.bigthermo .knob{position:absolute;left:52px;width:106px;height:68px;border-radius:34px;background:#fff;box-shadow:0 0 0 6px var(--gold),0 6px 10px #0003}
+.bigthermo .tick{position:absolute;left:170px;font-size:38px;transform:translateY(-50%);color:#5D5480}
+.bigthermo .zero{position:absolute;left:60px;width:110px;height:6px;background:#C9574B;border-radius:3px}
+.tbtn{font-size:60px;background:#fff;border-radius:50%;box-shadow:0 7px 0 #DCD5EF;color:var(--navy)}
+.tscene svg{width:100%;height:100%}
+.tscene .drop{opacity:0}
+.tscene .rain{stroke:#7FA6D9;stroke-width:5;stroke-linecap:round;opacity:0}
+.tscene .flake{fill:#fff;opacity:0}
+.tscene.raining .drop,.tscene.snowing .drop{opacity:1;animation:fall 1.3s linear infinite}
+.tscene.raining .rain{opacity:1}
+.tscene.snowing .flake{opacity:1}
+.tscene.snowing .drop{animation-duration:3s}
+@keyframes fall{from{transform:translateY(0)}to{transform:translateY(230px)}}
+.tread{display:flex;align-items:center;gap:36px;background:#fff;border-radius:40px;padding:0 44px;box-shadow:0 8px 0 #DCD5EF}
+.tread b{font-weight:400;font-size:64px;color:var(--navy);white-space:nowrap}
+.tread span{font-size:42px}
+
+/* ---------- 겨울 생활 ---------- */
+.fgrid{position:absolute;left:170px;right:170px;top:220px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px 50px}
+.flip.food{height:340px}
+.flip.food .f .pic{inset:20px 40px 80px}
+.flip.food .fn{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-size:48px}
+.flip.food .b{font-size:inherit;padding:20px;text-align:center}
+.flip.food .bn{font-size:56px;color:var(--red)}
+.flip.food .bt{font-size:44px;margin-top:10px}
+.flip.food .bs{font-size:36px;color:#7A6F96;margin-top:8px}
+.bigcal{background:#fff;border-radius:44px;box-shadow:0 10px 0 #DCD5EF;padding:30px 40px}
+.bigcal .ch{text-align:center;font-size:52px;color:var(--navy);margin-bottom:16px}
+.bigcal .cg{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.bigcal .cg b{font-weight:400;text-align:center;font-size:36px;padding:6px 0;color:#6A6290}
+.bigcal .cg i{font-style:normal;height:104px;border-radius:20px;background:#F6F3FB;font-size:40px;padding:8px 14px;position:relative}
+.bigcal .sun{color:#C9574B !important}.bigcal .sat{color:#3B6FB6 !important}
+.bigcal .ev{background:#FFF0C8 !important;cursor:pointer;box-shadow:0 0 0 5px #F2C14E;animation:pulse 1.6s infinite}
+.bigcal .ev.sel{background:#FFD98A !important;animation:none;box-shadow:0 0 0 8px #E39B2E}
+.evdot{position:absolute;right:12px;bottom:6px;font-size:34px;color:#E39B2E}
+.evpic{width:300px;height:300px;margin:0 auto;position:relative}
+.evpic .pic{position:absolute;inset:0}
+.evpic svg{width:100%;height:100%}
+.oxcard{background:#fff;border-radius:50px;box-shadow:0 10px 0 #DCD5EF;position:absolute}
+.oxq{position:absolute;left:480px;right:40px;top:90px;font-size:58px;line-height:1.4}
+.oxfb{position:absolute;left:480px;right:40px;top:330px;font-size:40px;line-height:1.4;color:#5D5480}
+.oxfb b{color:var(--red);font-weight:400}
+.oxbtn{font-size:150px;border-radius:50px;background:#fff;box-shadow:0 10px 0 #DCD5EF;line-height:1}
+.oxbtn.o{color:#3B6FB6}.oxbtn.x{color:#C9574B}
+.oxbtn:active{transform:translateY(6px)}
+.oxcnt{font-size:40px;color:#fff;text-align:right;text-shadow:0 2px 6px #0004}
+.oxdone{display:flex;height:100%;align-items:center;justify-content:center;font-size:80px;color:var(--navy)}
+
+/* ---------- 정리 ---------- */
+.mcore{background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:90px;color:var(--navy);box-shadow:0 0 0 14px #DDEBF8,0 10px 20px #0002}
+.mnode{display:flex;align-items:center;gap:20px;padding:0 30px;border-radius:70px;font-size:60px;box-shadow:0 8px 0 #0001}
+.micon{width:96px;height:96px;position:relative;flex:none}
+.micon .pic{position:absolute;inset:0}
+.micon svg{width:96px;height:96px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;align-content:center;justify-content:center}
+.chip{font-size:38px;padding:10px 22px;border-radius:30px;box-shadow:0 4px 0 #0001}
+.starrow{display:flex;justify-content:center;gap:18px;font-size:120px;color:#F2C14E;text-shadow:0 6px 0 #C99A25}
+.endline{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-size:58px;color:#fff;text-shadow:0 4px 0 #8E86C2,0 0 20px #4A4F7A}
+.endline b{color:#FFE3A3;font-weight:400}

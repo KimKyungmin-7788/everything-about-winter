@@ -1,0 +1,131 @@
+/* 2차시 활동지 공통 스타일 — A4 세로, 콘텐츠 186×271mm */
+@font-face{font-family:"DottedKR";src:url("../shared/fonts/dotted-korean.ttf") format("truetype")}
+:root{
+  --scene-w:58mm; --scene-h:32.6mm;     /* 그림 카드 = 붙이는 칸 (16:9) */
+  --word-w:58mm;  --word-h:24mm;        /* 낱말 카드 = 붙이는 칸 */
+  --stk-w:22mm;   --stk-h:16mm;         /* 선물 스티커 = 달력 칸 안 붙이는 자리 */
+  --ink:#222; --line:#333; --soft:#F3F0FA;
+}
+@page{size:A4;margin:14mm 12mm 12mm 12mm}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans KR",sans-serif;color:var(--ink);font-size:12pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:186mm;min-height:200mm;page-break-after:always;position:relative}
+.page:last-child{page-break-after:auto}
+@media screen{body{background:#ddd}.page{background:#fff;margin:10mm auto;padding:14mm 12mm 12mm;width:210mm;min-height:297mm;box-shadow:0 2px 10px #0003}}
+
+/* 머리말 (1쪽만) */
+.head{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2.5px solid var(--line);padding-bottom:3mm;margin-bottom:5mm}
+.head .t{font-family:"Jua",sans-serif;font-size:20pt}
+.hinfo{font-size:12pt;white-space:nowrap}
+.nline{display:inline-block;width:32mm;border-bottom:2.5px solid var(--line);margin-left:1mm}
+.cardhead{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:2mm}
+.cardhead .t{font-family:"Jua",sans-serif;font-size:18pt}
+
+.ptitle{font-family:"Jua",sans-serif;font-size:18pt;background:var(--soft);border-radius:4mm;padding:2.5mm 5mm;margin-bottom:6mm;display:flex;align-items:baseline;gap:4mm}
+.ptitle small{font-family:"Noto Sans KR";font-size:10pt;color:#666}
+.ptitle .opt{font-family:"Noto Sans KR";font-size:10pt;border:1.5px solid #666;border-radius:3mm;padding:.5mm 2.5mm;margin-left:2mm}
+
+/* 문항 */
+.q{margin-bottom:11mm}
+.qt{font-size:14pt;font-weight:700;display:flex;align-items:flex-start;gap:3mm;margin-bottom:5mm;line-height:1.4}
+.qn{flex:none;width:8mm;height:8mm;border-radius:50%;border:2px solid var(--line);font-size:12pt;display:flex;align-items:center;justify-content:center;margin-top:.5mm}
+.tnote{font-size:10pt;color:#888;margin-top:3mm}
+
+/* 그림 박스 */
+.box169{aspect-ratio:16/9;width:100%}
+.sq{aspect-ratio:1/1;width:100%}
+.tag{border:1.5px dashed #999;display:flex;align-items:center;justify-content:center;text-align:center;color:#888;font-size:9pt;line-height:1.3;background:#fafafa}
+
+/* 고르기 카드 */
+.choices{display:flex;justify-content:center;gap:10mm}
+.choice{width:50mm;border:2px solid var(--line);border-radius:5mm;padding:3mm;text-align:center}
+.choices.big .choice{width:64mm}
+.cpic{height:30mm;display:flex;align-items:center;justify-content:center}
+.cpic svg{height:28mm;width:auto}
+.cpic .thermo{height:30mm}
+.cpic .box169{width:44mm}
+.clab{font-size:14pt;margin-top:2mm;font-weight:700}
+
+/* ○/✕ */
+.oxtable{border-top:1px solid #ccc}
+.oxrow{display:flex;align-items:center;min-height:21mm;font-size:13pt;border-bottom:1px solid #ccc}
+.oxrow.oxh{min-height:12mm}
+.oxpic{width:34mm;flex:none;padding:1.5mm 3mm 1.5mm 0}
+.oxrow .label{flex:1;padding-left:3mm;font-weight:700}
+.oxcell{width:20mm;text-align:center;flex:none}
+.oxbox{width:13mm;height:13mm;border:2px solid #000;margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:15pt;color:#000}
+.oxhead{font-size:15pt;font-weight:700}
+.oxhead small{display:block;font-size:9pt;font-weight:400}
+
+/* 점 잇기 */
+.match{display:flex;justify-content:space-between;padding:0 8mm}
+.mcol{display:flex;flex-direction:column;gap:7mm}
+.mrow{display:flex;align-items:center;gap:4mm;height:26mm}
+.mpic{width:46mm}
+.mword{width:40mm;height:16mm;border:2px solid var(--line);border-radius:3mm;display:flex;align-items:center;justify-content:center;font-size:16pt;font-weight:700}
+.dot{width:4mm;height:4mm;flex:none;display:inline-block}
+.dot-r{background:#E03131;border-radius:50%}.dot-b{background:#1971C2;border-radius:50%}.dot-g{background:#2F9E44;border-radius:50%}
+.sh-circle{background:#000;border-radius:50%}.sh-square{background:#000;width:3.6mm;height:3.6mm}
+.sh-tri{width:0;height:0;border-left:2.2mm solid transparent;border-right:2.2mm solid transparent;border-bottom:4mm solid #000}
+
+/* 붙이는 칸 */
+.slot{border:2px dashed #555;display:flex;align-items:center;justify-content:center;text-align:center;color:#999;font-size:9pt;line-height:1.3;flex:none}
+.slot.scene{width:var(--scene-w);height:var(--scene-h)}
+.slot.word{width:var(--word-w);height:var(--word-h)}
+.pastepair{display:flex;flex-direction:column;gap:9mm;align-items:center}
+.pp{display:flex;align-items:center;gap:8mm}
+.pp .scene{width:var(--scene-w)}
+.arrow{font-size:20pt}
+
+/* 달력 */
+.cal{border-collapse:collapse;margin:0 auto;font-size:13pt}
+.cal caption{font-size:13pt;font-weight:700;margin-bottom:2mm}
+.cal th,.cal td{border:1.5px solid #555;width:24mm;text-align:center}
+.cal th{height:9mm;font-size:12pt;background:#f2f2f2}
+.cal td{height:13mm;vertical-align:top;text-align:left;padding:1mm 2mm;font-weight:700}
+.lv-da .cal td{height:20mm}
+.cal .sun{color:#C92A2A}.cal .sat{color:#1864AB}
+.sticker-slot{width:var(--stk-w);height:var(--stk-h);border:2px dashed #555;margin:0 auto;position:relative}
+.sticker-slot span{position:absolute;left:1mm;top:0;font-size:10pt}
+.slotcell{padding:1mm !important;vertical-align:middle !important}
+
+/* 낱말 퀴즈 */
+.bogi{border:2px solid var(--line);border-radius:3mm;padding:2.5mm 5mm;font-size:14pt;display:inline-block;margin:0 0 6mm 10mm;font-weight:700}
+.wq{display:flex;align-items:center;gap:10mm;margin:0 0 6mm 10mm}
+.wpic{width:46mm}
+.letters{display:flex;gap:3mm}
+.lbox{width:22mm;height:22mm;border:2.5px solid var(--line);display:flex;align-items:center;justify-content:center}
+.trace{font-family:"DottedKR";color:#555;letter-spacing:1px}
+.lbox .trace{font-size:40pt;line-height:1}
+
+/* 4쪽 */
+.plate{width:96mm;height:56mm;margin:0 auto;border:2.5px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 4mm #f4f4f4}
+.cimg{width:44mm}
+.sentence{font-size:16pt;margin-top:8mm;text-align:center;font-weight:700}
+.wline{display:inline-block;width:70mm;border-bottom:2.5px solid var(--line);height:10mm;vertical-align:bottom}
+.sentence.da{display:flex;align-items:center;justify-content:center;gap:4mm}
+.slot.inl{display:inline-flex}
+.trow{display:flex;align-items:center;gap:5mm;margin-bottom:5mm}
+.tpic{width:42mm;flex:none}
+.tsent{font-size:13pt;font-weight:700;white-space:nowrap;display:flex;align-items:center;gap:2mm}
+.tbox{display:inline-flex;align-items:center;height:14mm;padding:0 2mm;border-bottom:2.5px solid var(--line)}
+.tbox .trace{font-size:20pt}
+
+/* 5쪽 */
+.colorbox{width:165mm;margin:4mm auto 0}
+
+/* 붙임자료 */
+.cutsec{margin-bottom:5mm}
+.cuttitle{font-size:11pt;font-weight:700;margin-bottom:2mm}
+.cutgrid{display:flex;flex-wrap:wrap;gap:6mm}
+.cut{border:1.5px dashed #444;position:relative;overflow:hidden;background:#fff}
+.cut.scene{width:var(--scene-w);height:var(--scene-h)}
+.cut.scene .fill{position:absolute;inset:0;width:auto;aspect-ratio:auto}
+.cut.scene em{position:absolute;right:1mm;bottom:.5mm;font-style:normal;font-size:8pt;background:#fffc;padding:0 1mm}
+.cut.word{width:var(--word-w);height:var(--word-h);display:flex;align-items:center;gap:2mm;padding:0 2mm}
+.cut.word .wico{width:22mm;flex:none}
+.cut.word b{font-size:18pt}
+.cut.sticker{width:var(--stk-w);height:var(--stk-h)}
+.cut.sticker .sq{height:100%;width:auto;margin:0 auto}
+.cards .cutgrid .cut.scene{width:var(--scene-w)}
+.cards:not(.x) .cutgrid{row-gap:8mm}

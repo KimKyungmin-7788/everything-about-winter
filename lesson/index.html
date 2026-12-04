@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>포근이의 첫눈 오는 날 — 겨울 1차시</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="slides"></div>
+  <canvas id="snow" width="1920" height="1080"></canvas>
+  <div id="topbar">
+    <div id="phases"></div>
+    <div id="clock">00:00</div>
+    <div id="stars"><span class="s">★</span><span id="starN">0</span></div>
+  </div>
+  <div id="toast"></div>
+  <div id="tools">
+    <button id="bNotes" title="교사용 메모 (T)">📝</button>
+    <button id="bPick" title="이름 뽑기 (N)">🎲</button>
+    <button id="bSound" title="소리 켜기/끄기 (M)">🔈</button>
+    <button id="bFull" title="전체 화면 (F)">⛶</button>
+  </div>
+  <div id="nav">
+    <span id="pageno">1 / 14</span>
+    <button id="bPrev" aria-label="이전">◀</button>
+    <button id="bNext" aria-label="다음">▶</button>
+  </div>
+  <div id="notes"><button class="x" id="notesX">✕</button><div id="notesBody"></div></div>
+  <div id="modal">
+    <div class="box">
+      <button class="x" id="modalX">✕</button>
+      <h2>🎲 누가 발표할까요?</h2>
+      <div class="pick" id="pickName">?</div>
+      <div class="btns"><button id="bDraw">뽑기</button><button id="bEditNames">이름 고치기</button></div>
+      <div id="nameEdit" style="display:none">
+        <p class="small">한 줄에 한 명씩 적어 주세요. 이름은 이 컴퓨터의 브라우저에만 저장됩니다.</p>
+        <textarea id="names"></textarea>
+        <div class="btns"><button id="bSaveNames">저장</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

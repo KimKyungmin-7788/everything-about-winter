@@ -5,6 +5,12 @@
 'use strict';
 const W = 1920, H = 1080;
 const IMG = '../assets/img/';
+/* 승인된 그림만 표시 (docs/asset-log.md의 '승인' 행과 맞출 것). 값 = 파일 이름 */
+const APPROVED = {
+  C01:'C01', C02:'C02', C05:'C05_v3', C06:'C06', C07:'C07',
+  B03:'B03', I01:'I01_v2'
+};
+const src = id => APPROVED[id] ? IMG + APPROVED[id] + '.png' : '';
 const $ = (s, el = document) => el.querySelector(s);
 const stage = $('#stage'), slidesEl = $('#slides');
 
@@ -24,8 +30,8 @@ function pic(id, x, y, w, h, cls = '') {
   const d = el('div', 'pic ' + cls);
   const im = new Image(); im.alt = LABELS[id] || id; im.draggable = false;
   im.onerror = () => { d.classList.add('ph'); d.dataset.label = LABELS[id] || id; d.insertAdjacentText('beforeend', (LABELS[id] || id)); d.style.whiteSpace = 'pre-line'; };
-  im.src = IMG + id + '.png';
   d.appendChild(im);
+  if (src(id)) im.src = src(id); else im.onerror();
   if (x != null) place(d, x, y, w, h);
   return d;
 }
@@ -33,8 +39,8 @@ function bg(id, kind = '') {
   const d = el('div', 'bg');
   const im = new Image(); im.alt = '';
   im.onerror = () => { d.classList.add('ph'); if (kind) d.classList.add(kind); d.dataset.label = LABELS[id] + ' (그림 준비 중)'; im.remove(); };
-  im.src = IMG + id + '.png';
   d.appendChild(im);
+  if (src(id)) im.src = src(id); else im.onerror();
   return d;
 }
 const sleep = ms => new Promise(r => setTimeout(r, ms));

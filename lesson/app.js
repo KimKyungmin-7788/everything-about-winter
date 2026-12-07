@@ -8,7 +8,8 @@ const IMG = '../assets/img/';
 /* 승인된 그림만 표시 (docs/asset-log.md의 '승인' 행과 맞출 것). 값 = 파일 이름 */
 const APPROVED = {
   C01:'C01', C02:'C02', C05:'C05_v3', C06:'C06', C07:'C07',
-  B03:'B03', I01:'I01_v2'
+  B03:'B03', I01:'I01_v2', I18:'I18_v2',
+  I02:'I02', I03:'I03', I04:'I04', I05:'I05', I06:'I06', I07:'I07', I08:'I08', I09:'I09', I10:'I10', I11:'I11', I12:'I12', I13:'I13', I14:'I14', I15:'I15', I16:'I16', I17:'I17', I19:'I19', I20:'I20', I21:'I21', I22:'I22', I23:'I23', I24:'I24', I25:'I25', I26:'I26'
 };
 const src = id => APPROVED[id] ? IMG + APPROVED[id] + '.png' : '';
 const $ = (s, el = document) => el.querySelector(s);
